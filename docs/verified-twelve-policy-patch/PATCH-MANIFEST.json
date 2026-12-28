@@ -1,0 +1,495 @@
+{
+  "project_hint": "my-apps-legal",
+  "status": "PATCH_ONLY_NOT_DEPLOYED",
+  "deployment_version_unknown": true,
+  "source_policy_ref": "94f30c89161dfe00e052e3b3889d54b6fd9b43e9",
+  "scope": {
+    "replace_exactly": 24,
+    "known_live_unchanged_guard_paths": 12,
+    "full_live_manifest_required": true
+  },
+  "patch": [
+    {
+      "path": "/bibilia/privacy.html",
+      "expected_current_http_body_sha256": "73539acbf94c07a56fc38b8b17fdf4131b097232c3b05108b0efca8523fce0a7",
+      "candidate_raw_sha256": "36706649d2ff47045751ec95759ba377ee2af84bc95eca56b1e7422d9b99ea7c",
+      "candidate_git_blob_sha1": "cf41791524b2ecbb33a2ecb9fdc58eac9bf5b330",
+      "candidate_gzip_sha256": "962129c33e6647d35cd8292fe8b847db227466c071b50c4186c1baddaa2a3500",
+      "bytes": 6760
+    },
+    {
+      "path": "/bibilia/terms.html",
+      "expected_current_http_body_sha256": "b150d522e6ec5a83bdcfdc29dd6f652514e309b2de7efcd71d3f022ff6cf7a70",
+      "candidate_raw_sha256": "73f53702c5716302c65da47fd92e0ec8c8b219f4b34d7c361ff46ccc06b0520f",
+      "candidate_git_blob_sha1": "0ab09e2958dfcbdf28d41bd4058390db1ba94308",
+      "candidate_gzip_sha256": "92987a09d7d6cf6e6fc5b4e8f54ebeec870f5c6b7c36ab4544268538ac799db4",
+      "bytes": 6094
+    },
+    {
+      "path": "/blockpulz/privacy.html",
+      "expected_current_http_body_sha256": "463b24cd2de252539720edae394ec8ffa7b56335ec25467be289501b1b166382",
+      "candidate_raw_sha256": "7e494f1b61991623e44dd929cb1e8911d5257a23b3a123d3adf1fb87ea3fc59c",
+      "candidate_git_blob_sha1": "2e6925d73b7fc4d04ab0057c60eddbf6d8e57db5",
+      "candidate_gzip_sha256": "e0fea348659a4b17dd40f92b156566c553e9925d1dcb34d51bd9c9953ede6842",
+      "bytes": 7013
+    },
+    {
+      "path": "/blockpulz/terms.html",
+      "expected_current_http_body_sha256": "a5c5e88552db9f37091381eade6331882f06edb47d815e9780fd8b7ba7f2175b",
+      "candidate_raw_sha256": "91e2055c41b7677f0f7668f34d6828d5fb635c2b3fa26d3c1d8d2cfc4d311a3c",
+      "candidate_git_blob_sha1": "b3688df97e2a86ea46a695021bdb86bf47f53921",
+      "candidate_gzip_sha256": "398faf8b4973fab677dcc67e8a403dd4d5eeef9cd01db8d63d335fbbf1df50d4",
+      "bytes": 6672
+    },
+    {
+      "path": "/brickbreaker/privacy.html",
+      "expected_current_http_body_sha256": "d83819abc9bd1004bb0c823530fafcfd203b845c92a97fa3b7ad4a07c862e4de",
+      "candidate_raw_sha256": "699ee5591f559245c14f8c0f89f2f9884405137331aacc391f79bee2f613c225",
+      "candidate_git_blob_sha1": "ef0b2228063b9db69dd927273a1c0a03c1a64a2c",
+      "candidate_gzip_sha256": "b5bb23a64d6aa1683cc0a93bb47d4e964c2175679fd1cf5a83c0053196335e9f",
+      "bytes": 7272
+    },
+    {
+      "path": "/brickbreaker/terms.html",
+      "expected_current_http_body_sha256": "fc0940ed416da7a6d5ae0d2601b801502955c16963cf47f5adc0fbd7a4095d9e",
+      "candidate_raw_sha256": "17d274ff20ad8842e498c432c57ef1e4e9193abb143203de2f019b71870ff6bb",
+      "candidate_git_blob_sha1": "372cfd017c0cd850e2f0e11396dfad21c03c4c19",
+      "candidate_gzip_sha256": "790d924420f15d8e7e759bffc4f9acaa4d28b200e499e29187315694d0640687",
+      "bytes": 6465
+    },
+    {
+      "path": "/constructioncalculator/privacy.html",
+      "expected_current_http_body_sha256": "586d5ea5e2e23adc1d290745a651d9a5e7736de025ea5c4fea9795e5ca9b62b9",
+      "candidate_raw_sha256": "a8406c7f3c11d9beb4682c43a2c7512a829798151ec28588f775e2dfac5e4241",
+      "candidate_git_blob_sha1": "6497d7cfd222897031f5c8e7b81e9127957fc4e7",
+      "candidate_gzip_sha256": "651304e1467ee4fce58c363a980bf12f879f19ce7851026a79851a60b8b61d73",
+      "bytes": 6701
+    },
+    {
+      "path": "/constructioncalculator/terms.html",
+      "expected_current_http_body_sha256": "802b8e31dd1fe1ba84a3aeb44ce38caebe09b598fd7579124aafe40dbc306dbf",
+      "candidate_raw_sha256": "07dd8a574d4d7a56013148f099f862f211587c300fbe441f431db2933d1c7499",
+      "candidate_git_blob_sha1": "9422fc6dd6b4b772c3f41135cb93bfeb2edf8e73",
+      "candidate_gzip_sha256": "c6efcf8b9c4c115ce9173ff2f138658f669c6ebf520a641668390d47f96d1fb4",
+      "bytes": 6912
+    },
+    {
+      "path": "/cvstudio/privacy.html",
+      "expected_current_http_body_sha256": "329219482f2f3217cfc41ea00ffddc809006c80ec50178d38fd1584fe0d836ed",
+      "candidate_raw_sha256": "07954e243ad78cd51f9d1144d6cca5a8d5b5f9c617918867491b32395cefaeb0",
+      "candidate_git_blob_sha1": "f38264f6f8a592e56eef9017c4861b179665a03e",
+      "candidate_gzip_sha256": "a779a846a3cb08741e1195399d958db143178fe5c2782563cbcbbc00f2716c50",
+      "bytes": 6792
+    },
+    {
+      "path": "/cvstudio/terms.html",
+      "expected_current_http_body_sha256": "780aac6bb6180dbc6c767e006ea0389da7de15aa94cc965a942efb1ee4d58d88",
+      "candidate_raw_sha256": "32ac4757ff46f71d4a1bc0c882e8ad34daafb58d9ee6f3bf827dabe1678061f3",
+      "candidate_git_blob_sha1": "3731fc88b189a59e2173440dd014f6bcd5144b62",
+      "candidate_gzip_sha256": "9a6474a90b571ca8eae77d6926b0d980143b1603f91451c0c5adf0eb00a91ee2",
+      "bytes": 6332
+    },
+    {
+      "path": "/dairypulse/privacy.html",
+      "expected_current_http_body_sha256": "d6be67f306e0e6cb0af489f1b66745c4be29a8fb177cfd0f67b6cfb2e2883781",
+      "candidate_raw_sha256": "1bed0ae936c71219516d044334d95dcb0afde3aa3ef5c305ae03ff7506ae7e5a",
+      "candidate_git_blob_sha1": "ae7173e2eff2b7437da0632670c5851b40995f14",
+      "candidate_gzip_sha256": "6cae4775a68d7e6600d89aed8cb7ab50bbdff85aaa8feaceaf8e9290da2e3cab",
+      "bytes": 5596
+    },
+    {
+      "path": "/dairypulse/terms.html",
+      "expected_current_http_body_sha256": "a42dcce8ce1f19ea1c7166c15596aafa6f0aa5104dd19ada3c10cc6d9cd7c560",
+      "candidate_raw_sha256": "3f571521cf5b69c7996e6ca36a25b055caf64065fc81f282e3f9d385ea60eed6",
+      "candidate_git_blob_sha1": "fcd6232ecef73daf13e92a6ba708880663b415a5",
+      "candidate_gzip_sha256": "0c0954901a9738b0474df264dddddbb6651d75fb6a6cc816bbc1ea94b78d0682",
+      "bytes": 5600
+    },
+    {
+      "path": "/moneyflow/privacy.html",
+      "expected_current_http_body_sha256": "7ad90ae08ae24578b2a6347931c59b3729beea7ba6137522c6192be1e87d89b5",
+      "candidate_raw_sha256": "3e1e4ffda5010dfb5c7407768d4b55e81e9c146dfba0d78c2ceaa1a2be4b981d",
+      "candidate_git_blob_sha1": "3d59a68a772cb6f600a3b87437042656cfc0f2fc",
+      "candidate_gzip_sha256": "599f1444c3278c4d26efb77c7e95aac2125a20a2b5637b92a36e19a67afa03c6",
+      "bytes": 6982
+    },
+    {
+      "path": "/moneyflow/terms.html",
+      "expected_current_http_body_sha256": "e155b35bbe59a6379946e1d7835dc14f2193878de706d81eb2e70e7c983f385c",
+      "candidate_raw_sha256": "e4ab7b747e41b87ad7de13271794b9966b8a7ecd1066cf134cf6083a1a8bafd8",
+      "candidate_git_blob_sha1": "c3ab2d479edcad079b1ede6060f0571e3ad5ee9a",
+      "candidate_gzip_sha256": "6f1180ae1616eda3ad472f970e38557c8fa83705eb9090e4ea3bb38a448da148",
+      "bytes": 6580
+    },
+    {
+      "path": "/mybible/privacy.html",
+      "expected_current_http_body_sha256": "7c092d4ae79c4aa5595893973721e76b0c1326a5e201e97e10248dc92c4dccda",
+      "candidate_raw_sha256": "b8cb16000eb4247b2237572192fc4e646c49f8d1eaf9f66ff3e718349b2f6a33",
+      "candidate_git_blob_sha1": "6d6ea082aba1c4c8d5089f796c8b0ee7dc91ffd6",
+      "candidate_gzip_sha256": "d97121c11267f27b27193ae08e658a91de9ba93c2a77e99d75c67cf37895f7c6",
+      "bytes": 7940
+    },
+    {
+      "path": "/mybible/terms.html",
+      "expected_current_http_body_sha256": "562c3294b99f0d681ff5957ec79fefb9d95adab53f2bbee2f88637641a6c28d6",
+      "candidate_raw_sha256": "bf8882cef66fd63dbe6b5b5f05da23534e5596d57b7b0b0816af011952332f63",
+      "candidate_git_blob_sha1": "6da56d941d1c337d48d9e2e139040c9a94408d77",
+      "candidate_gzip_sha256": "be0d5967acef215b044d9001b4777658f119feb3d354e49389a4790846a1f635",
+      "bytes": 7270
+    },
+    {
+      "path": "/officetab/privacy.html",
+      "expected_current_http_body_sha256": "5554e9add850970cbe1db20b766b051d149725211babf0eceab9722a4a83cc5c",
+      "candidate_raw_sha256": "bcb28193ec513cf9c08bdb4d33d42b37c3f714fd19a128f9caadac7f437eb4f3",
+      "candidate_git_blob_sha1": "25071191f3dcbd3a4a59a70217cdc4310ed74ab9",
+      "candidate_gzip_sha256": "0b58bb4eedb32d5e7967e90872e72c5cc7373c20bf038d49490053d28bcb93bd",
+      "bytes": 5967
+    },
+    {
+      "path": "/officetab/terms.html",
+      "expected_current_http_body_sha256": "f57bd0d514ef8e6adf53f529aa2d14f041cb7def87b2e15f0a6e6b20f7bf53a8",
+      "candidate_raw_sha256": "180d950e1ccabadc745151770f34f5c68eb84a7069b81608a5ebad7b5fe1e7d0",
+      "candidate_git_blob_sha1": "7dfa87228fe1d8237b491fd31300515a2dd544b1",
+      "candidate_gzip_sha256": "95e0342623b8a4dc7939eec97cd97df1a3c9533be59208d85d4c3ac2f0d854fd",
+      "bytes": 6225
+    },
+    {
+      "path": "/picspec/privacy.html",
+      "expected_current_http_body_sha256": "978403c3e36a43b2b5111fba805cb1037fe1982a50f214b13e69303e9fbda81e",
+      "candidate_raw_sha256": "9f218afa490af10d70e4648f304ba7cf321163f4c35a8cb6302267a5479d3e26",
+      "candidate_git_blob_sha1": "330f068f12dc0df557eab627e150e389548f8a6b",
+      "candidate_gzip_sha256": "db2bd1bca5f9cba582841352b6a64c4553ad7847c72627c2ce855889d249d7ca",
+      "bytes": 6793
+    },
+    {
+      "path": "/picspec/terms.html",
+      "expected_current_http_body_sha256": "d65222ca5e9a8d0b56e429a2edc2a582a67df2026bc0d6085aa33ee4420d838c",
+      "candidate_raw_sha256": "46622d179d740d3a1dc4584184d85aacd710eb05363f33ef96a1a1dfb8931903",
+      "candidate_git_blob_sha1": "22839f6c1385ce8532a672b1cd51899b117754cd",
+      "candidate_gzip_sha256": "bc79e8ed4e41debd78d678503bf2ca0e091b3098a35f8ab1d9d2e4fdedd52a4f",
+      "bytes": 6299
+    },
+    {
+      "path": "/sudokumaster/privacy.html",
+      "expected_current_http_body_sha256": "1904b962c05029523fd58f20f3387a28384b66812e94547caf619f02191385bd",
+      "candidate_raw_sha256": "f4431a7bcc5dbc06994c5934ed380fe0db4f0a40895f064d7066011a083cb014",
+      "candidate_git_blob_sha1": "6cc68d3aa38e113e980b4cd6e1adc1f848ee061f",
+      "candidate_gzip_sha256": "c909dada1ca44b46de064d5d5bb103a79101616da8a51ab22177eea45542f561",
+      "bytes": 5301
+    },
+    {
+      "path": "/sudokumaster/terms.html",
+      "expected_current_http_body_sha256": "1fbe4a041a7eea1a225d36e2e9488b8e602a7e107cba4f1cd787286610e6ca8d",
+      "candidate_raw_sha256": "4c71d07f27ed9333da172e73d2e4ad39e69949f9a4ff0a6ad5e94929280f8df5",
+      "candidate_git_blob_sha1": "7c22a868f7e030663acf64a751d2ba7416f0ebc4",
+      "candidate_gzip_sha256": "14e72172100265305a57faa77f0abc242c30b8f814b0f32d3c8448d512e77571",
+      "bytes": 5371
+    },
+    {
+      "path": "/wordatlas/privacy.html",
+      "expected_current_http_body_sha256": "80885612610d8bb7514ad8550971441c862e8802851d358430e8564b61698b0d",
+      "candidate_raw_sha256": "3304343ec0093f61f9463a8807d4896f1e7c7570bfe9d6efa0f54a2343671ca6",
+      "candidate_git_blob_sha1": "a5826757f7062e3472b93d9200d30bb5bc9e900a",
+      "candidate_gzip_sha256": "2650371a6f781173b6e8c1828eae3d6b87edbf64a1fdc22a5c83fcbf561182b5",
+      "bytes": 6605
+    },
+    {
+      "path": "/wordatlas/terms.html",
+      "expected_current_http_body_sha256": "cd67c7289f49336f751a1f266e18081cb7af5e045f84017cea02762615f7b127",
+      "candidate_raw_sha256": "20be5dd54331dd544b6f0084e100d4f8640047a14d9c2106a15f0a95a8069379",
+      "candidate_git_blob_sha1": "a9fb0713ebf20faa5722e55f2f92f03c7fe8bfae",
+      "candidate_gzip_sha256": "01801b3e2a209ccb24d629cb3961f6f06f729e53c59e7d3f7a9779897d212ac9",
+      "bytes": 6912
+    }
+  ],
+  "live_observed": [
+    {
+      "path": "/amora/privacy.html",
+      "raw_sha256": "f979a4f3e21e404d16b6ac1e8a817255e2999158d27e97fe43e4fa1cf21f3a23",
+      "git_blob_sha1": "cc0cf24a8fe032bacd7f65ed9a1f354fa8f4e856",
+      "bytes": 24804,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/amora/terms.html",
+      "raw_sha256": "9de6dfad7b13c02ef24f19034b3d50a0a2499ed2f2d7eeafe138cebdd8c42bed",
+      "git_blob_sha1": "1b502e12b90e637893ff34a071a28933ca9631d0",
+      "bytes": 8048,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/bibilia/privacy.html",
+      "raw_sha256": "73539acbf94c07a56fc38b8b17fdf4131b097232c3b05108b0efca8523fce0a7",
+      "git_blob_sha1": "d5da573c64240a264b1a310e5fa240f211debaa6",
+      "bytes": 21872,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/bibilia/terms.html",
+      "raw_sha256": "b150d522e6ec5a83bdcfdc29dd6f652514e309b2de7efcd71d3f022ff6cf7a70",
+      "git_blob_sha1": "7876ba9965a289787b79e6104aaedec874a710ea",
+      "bytes": 5466,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/blockpulz/privacy.html",
+      "raw_sha256": "463b24cd2de252539720edae394ec8ffa7b56335ec25467be289501b1b166382",
+      "git_blob_sha1": "5158c980263176452cd996c44ffa0a3064138afb",
+      "bytes": 22792,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/blockpulz/terms.html",
+      "raw_sha256": "a5c5e88552db9f37091381eade6331882f06edb47d815e9780fd8b7ba7f2175b",
+      "git_blob_sha1": "f61dc6b89874d89ca0538f5233f123df8b0fafba",
+      "bytes": 5922,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/brickbreaker/privacy.html",
+      "raw_sha256": "d83819abc9bd1004bb0c823530fafcfd203b845c92a97fa3b7ad4a07c862e4de",
+      "git_blob_sha1": "65f42de7cfefaade5a824eec5e77685adca683ec",
+      "bytes": 23011,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/brickbreaker/terms.html",
+      "raw_sha256": "fc0940ed416da7a6d5ae0d2601b801502955c16963cf47f5adc0fbd7a4095d9e",
+      "git_blob_sha1": "600d151c268730a8d9c97cb2f918592320e8109c",
+      "bytes": 6036,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/constructioncalculator/privacy.html",
+      "raw_sha256": "586d5ea5e2e23adc1d290745a651d9a5e7736de025ea5c4fea9795e5ca9b62b9",
+      "git_blob_sha1": "d5d243cedd3351df07b261abc101aaedef4b19a8",
+      "bytes": 23661,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/constructioncalculator/terms.html",
+      "raw_sha256": "802b8e31dd1fe1ba84a3aeb44ce38caebe09b598fd7579124aafe40dbc306dbf",
+      "git_blob_sha1": "3f9e0aaf625f3934edeae003b38e5d466e3da2ce",
+      "bytes": 6365,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/cvstudio/privacy.html",
+      "raw_sha256": "329219482f2f3217cfc41ea00ffddc809006c80ec50178d38fd1584fe0d836ed",
+      "git_blob_sha1": "80f97d45f983a9db83828eaed61f2b3527ba1529",
+      "bytes": 22836,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/cvstudio/terms.html",
+      "raw_sha256": "780aac6bb6180dbc6c767e006ea0389da7de15aa94cc965a942efb1ee4d58d88",
+      "git_blob_sha1": "e8ef16a97583717ec686272bada6585683618bf9",
+      "bytes": 6325,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/dairypulse/privacy.html",
+      "raw_sha256": "d6be67f306e0e6cb0af489f1b66745c4be29a8fb177cfd0f67b6cfb2e2883781",
+      "git_blob_sha1": "f4bb7e1401c91480de0d05da3e63ddbb442cbfeb",
+      "bytes": 26114,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/dairypulse/terms.html",
+      "raw_sha256": "a42dcce8ce1f19ea1c7166c15596aafa6f0aa5104dd19ada3c10cc6d9cd7c560",
+      "git_blob_sha1": "a93da635ab4e127b69c94113f49a1b14c7e2846c",
+      "bytes": 8434,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/invoiceflow/privacy.html",
+      "raw_sha256": "7e118b9dd3e68b9658b5671aa3fa2f6187f1921c191d7988a01884d71d2f9b09",
+      "git_blob_sha1": "11b9ac98985fc8f1425daa5548484b2a37dee61b",
+      "bytes": 22961,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/invoiceflow/terms.html",
+      "raw_sha256": "27b85f9fe4f113016ff0df8f8e8a11d8a6c032bc5dded51222b003d32beb4ac7",
+      "git_blob_sha1": "70899f25fcefb7fd2ac225b7dd3ce7dbfd85b856",
+      "bytes": 6439,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/moneyflow/privacy.html",
+      "raw_sha256": "7ad90ae08ae24578b2a6347931c59b3729beea7ba6137522c6192be1e87d89b5",
+      "git_blob_sha1": "a549871bea1ff1d6b6a9982b93d907c7288c88e4",
+      "bytes": 22730,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/moneyflow/terms.html",
+      "raw_sha256": "e155b35bbe59a6379946e1d7835dc14f2193878de706d81eb2e70e7c983f385c",
+      "git_blob_sha1": "34469a37a9eb8ed8bd42d5292b618b7606713270",
+      "bytes": 5782,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/moneypro/privacy.html",
+      "raw_sha256": "0cf6753da8ce94123ad8cf3d6ef8eabac60e38cd32a00b7aac30363eb8c0024f",
+      "git_blob_sha1": "a55e5544dab1f566597d7f64d1e41a35401fc700",
+      "bytes": 23548,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/moneypro/terms.html",
+      "raw_sha256": "a7f17ff7fb986f2207c3f82f23108e7fdb09317b734cf483fb66514870bdddd3",
+      "git_blob_sha1": "b43c5df71047b667f767bf64a285bce1972d64d9",
+      "bytes": 6580,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/mybible/privacy.html",
+      "raw_sha256": "7c092d4ae79c4aa5595893973721e76b0c1326a5e201e97e10248dc92c4dccda",
+      "git_blob_sha1": "c2c5266c06ec25ec593f69b0f3d906b244b6e684",
+      "bytes": 23609,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/mybible/terms.html",
+      "raw_sha256": "562c3294b99f0d681ff5957ec79fefb9d95adab53f2bbee2f88637641a6c28d6",
+      "git_blob_sha1": "d79354e052fe60755d8977782cffe6cd13f7516a",
+      "bytes": 6461,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/myhoroscope/privacy.html",
+      "raw_sha256": "3cfae90832afae9aae2414b7cd845bf8a3e96772ea4bba7ca9ebc8332017fd75",
+      "git_blob_sha1": "c793f9b3de5ba37abb5c6e6da341edf87391c3dc",
+      "bytes": 23318,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/myhoroscope/terms.html",
+      "raw_sha256": "0ecc7209425b6e6fdd7a61184a452a9c6854a4e158e860e4a3b5a2a9f3818b96",
+      "git_blob_sha1": "254a056d981a7b55a3441a597944ed84809bff88",
+      "bytes": 5722,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/officetab/privacy.html",
+      "raw_sha256": "5554e9add850970cbe1db20b766b051d149725211babf0eceab9722a4a83cc5c",
+      "git_blob_sha1": "99895bf8926473d068249c6b730e37e07c6e09db",
+      "bytes": 25882,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/officetab/terms.html",
+      "raw_sha256": "f57bd0d514ef8e6adf53f529aa2d14f041cb7def87b2e15f0a6e6b20f7bf53a8",
+      "git_blob_sha1": "36ff8f1d23ce10fb3ac690b823c4c822656e879c",
+      "bytes": 7518,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/pdfscanner/privacy.html",
+      "raw_sha256": "38c2483adb2b621f9b8e5971976498c50d36f9b993b15018409e39d9575c7fdc",
+      "git_blob_sha1": "3702ac15f13a85f562a3f140269cb569e1a99bdf",
+      "bytes": 25327,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/pdfscanner/terms.html",
+      "raw_sha256": "e11964c4763b1cc5b042c591b6f6295905ecd6db4e9329af33b3fc3ecc5bcbad",
+      "git_blob_sha1": "fd5fbea0855522a256c88e1d890b2be65cd0314e",
+      "bytes": 6917,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/picspec/privacy.html",
+      "raw_sha256": "978403c3e36a43b2b5111fba805cb1037fe1982a50f214b13e69303e9fbda81e",
+      "git_blob_sha1": "05770b85918d3ad555c77335d19e6fc0fa4bc3d1",
+      "bytes": 22925,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/picspec/terms.html",
+      "raw_sha256": "d65222ca5e9a8d0b56e429a2edc2a582a67df2026bc0d6085aa33ee4420d838c",
+      "git_blob_sha1": "1dabc7e7e1a7d3bf641265283d73dd32a5a79522",
+      "bytes": 6135,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/sudokumaster/privacy.html",
+      "raw_sha256": "1904b962c05029523fd58f20f3387a28384b66812e94547caf619f02191385bd",
+      "git_blob_sha1": "568b8d44c7b633a623f482b98302862c57ccc8f3",
+      "bytes": 25742,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/sudokumaster/terms.html",
+      "raw_sha256": "1fbe4a041a7eea1a225d36e2e9488b8e602a7e107cba4f1cd787286610e6ca8d",
+      "git_blob_sha1": "0494ff833505434deb69901f0303e1fbf536b25b",
+      "bytes": 6870,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/wordatlas/privacy.html",
+      "raw_sha256": "80885612610d8bb7514ad8550971441c862e8802851d358430e8564b61698b0d",
+      "git_blob_sha1": "f70bf9ba6f1a84e27b5b78596c4bdf8e4e266876",
+      "bytes": 22806,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/wordatlas/terms.html",
+      "raw_sha256": "cd67c7289f49336f751a1f266e18081cb7af5e045f84017cea02762615f7b127",
+      "git_blob_sha1": "57bc77bf8e2c6960a7ae3fbf8c383b3d961fb1bf",
+      "bytes": 6481,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/index.html",
+      "raw_sha256": "edcfe442994790a34ccf3d044813faad2d2edb33b371ed64c5b0bbb7b7e58f19",
+      "git_blob_sha1": "73d9fa607f144ed7f2c944716112ef9c861052c1",
+      "bytes": 7676,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/app-ads.txt",
+      "raw_sha256": "05f77d5c1f90e1b253040de58bc890bde3288a227ad9ce7d32c977d74e1bc27d",
+      "git_blob_sha1": "11f4c20abdd5a0d5d48d8e2024e901a6379e68e8",
+      "bytes": 59,
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8"
+    }
+  ]
+}
